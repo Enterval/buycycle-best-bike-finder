@@ -1,0 +1,9 @@
+data/bikes*.json
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+SHORTLIST.md
+ROAD_SHORTLIST.md
+top10.md
+top20_review.md
